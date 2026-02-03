@@ -3,7 +3,7 @@ from aiogram.client.default import DefaultBotProperties
 from aiogram.enums import ParseMode
 
 from app.config import settings
-from app.handlers import basic
+from app.handlers import analytics, basic
 
 
 def create_bot() -> Bot:
@@ -15,5 +15,6 @@ def create_bot() -> Bot:
 
 def create_dispatcher() -> Dispatcher:
     dispatcher = Dispatcher()
+    dispatcher.include_router(analytics.router)
     dispatcher.include_router(basic.router)
     return dispatcher

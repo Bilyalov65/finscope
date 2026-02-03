@@ -1,0 +1,71 @@
+user_text,expected_category
+500р на кофе,cafe_and_restaurants
+3к в пятёрочке,food_and_groceries
+1200 аптека,health
+такси до работы,transport
+перевод Иванову,transfers
+подписка нетфликс,subscriptions
+бытовая химия для дома на 3156 в магните,household
+купил хлеб в пятёрочке,food_and_groceries
+165 рублей молоко и яйца,food_and_groceries
+доставка из вкусвилла 2800,food_and_groceries
+обед в макдональдсе 650,cafe_and_restaurants
+кофе с собой 250,cafe_and_restaurants
+ужин в ресторане 4500,cafe_and_restaurants
+бизнес-ланч 380,cafe_and_restaurants
+бензин 3000,transport
+парковка 200,transport
+метро 60,transport
+каршеринг 450,transport
+яндекс такси 580,transport
+коммуналка 8500,housing
+аренда квартиры 35000,housing
+ремонт крана 2500,housing
+ипотека 28000,debt_and_loans
+кредит за машину 15000,debt_and_loans
+рассрочка за телефон 3500,debt_and_loans
+долг Петрову вернул 5000,debt_and_loans
+анализ крови 1800,health
+стоматолог 6000,health
+линзы 1500,health
+абонемент в зал 3500,fitness
+тренер персональный 2000,fitness
+бассейн 800,fitness
+куртка зимняя 8000,clothing
+кроссовки 5500,clothing
+билеты в кино 900,entertainment
+театр 2500,entertainment
+концерт 4000,entertainment
+квест с друзьями 1500,entertainment
+яндекс плюс 300,subscriptions
+спотифай 200,subscriptions
+icloud 100,subscriptions
+мобильная связь 500,subscriptions
+домашний интернет 800,subscriptions
+подписка на game pass 600,subscriptions
+курс по python 15000,education
+книга 800,education
+репетитор английского 2000,education
+детский сад 22000,kids
+игрушки сыну 1500,kids
+школьная форма 3000,kids
+кружок рисования дочке 2500,kids
+корм для собаки 2200,pets
+ветеринар кот 3500,pets
+наполнитель для кошачьего туалета 600,pets
+губки и средство для посуды 350,household
+робот-пылесос 15000,household
+стиральный порошок 800,household
+стрижка 1500,beauty
+маникюр жене 2000,beauty
+шампунь и крем в магнит косметик 900,beauty
+подарок маме на день рождения 3000,gifts
+цветы жене 2500,gifts
+зарплата 150000,income
+кэшбэк за январь 1200,income
+возврат за бракованный товар 2500,income
+перевод маме 10000,transfers
+скинул другу за обед 500,transfers
+500 за непонятно что,other
+госпошлина 2000,other
+штраф ГИБДД 500,other

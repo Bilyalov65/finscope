@@ -1,0 +1,71 @@
+user_text,expected,predicted,match
+500р на кофе,cafe_and_restaurants,cafe_and_restaurants,True
+3к в пятёрочке,food_and_groceries,food_and_groceries,True
+1200 аптека,health,health,True
+такси до работы,transport,transport,True
+перевод Иванову,transfers,transfers,True
+подписка нетфликс,subscriptions,subscriptions,True
+бытовая химия для дома на 3156 в магните,household,household,True
+купил хлеб в пятёрочке,food_and_groceries,food_and_groceries,True
+165 рублей молоко и яйца,food_and_groceries,food_and_groceries,True
+доставка из вкусвилла 2800,food_and_groceries,food_and_groceries,True
+обед в макдональдсе 650,cafe_and_restaurants,cafe_and_restaurants,True
+кофе с собой 250,cafe_and_restaurants,cafe_and_restaurants,True
+ужин в ресторане 4500,cafe_and_restaurants,cafe_and_restaurants,True
+бизнес-ланч 380,cafe_and_restaurants,cafe_and_restaurants,True
+бензин 3000,transport,transport,True
+парковка 200,transport,transport,True
+метро 60,transport,food_and_groceries,False
+каршеринг 450,transport,transport,True
+яндекс такси 580,transport,transport,True
+коммуналка 8500,housing,housing,True
+аренда квартиры 35000,housing,housing,True
+ремонт крана 2500,housing,housing,True
+ипотека 28000,debt_and_loans,debt_and_loans,True
+кредит за машину 15000,debt_and_loans,debt_and_loans,True
+рассрочка за телефон 3500,debt_and_loans,debt_and_loans,True
+долг Петрову вернул 5000,debt_and_loans,transfers,False
+анализ крови 1800,health,health,True
+стоматолог 6000,health,health,True
+линзы 1500,health,health,True
+абонемент в зал 3500,fitness,fitness,True
+тренер персональный 2000,fitness,fitness,True
+бассейн 800,fitness,fitness,True
+куртка зимняя 8000,clothing,clothing,True
+кроссовки 5500,clothing,clothing,True
+билеты в кино 900,entertainment,entertainment,True
+театр 2500,entertainment,entertainment,True
+концерт 4000,entertainment,entertainment,True
+квест с друзьями 1500,entertainment,entertainment,True
+яндекс плюс 300,subscriptions,subscriptions,True
+спотифай 200,subscriptions,subscriptions,True
+icloud 100,subscriptions,subscriptions,True
+мобильная связь 500,subscriptions,subscriptions,True
+домашний интернет 800,subscriptions,subscriptions,True
+подписка на game pass 600,subscriptions,subscriptions,True
+курс по python 15000,education,education,True
+книга 800,education,education,True
+репетитор английского 2000,education,education,True
+детский сад 22000,kids,kids,True
+игрушки сыну 1500,kids,kids,True
+школьная форма 3000,kids,kids,True
+кружок рисования дочке 2500,kids,kids,True
+корм для собаки 2200,pets,pets,True
+ветеринар кот 3500,pets,pets,True
+наполнитель для кошачьего туалета 600,pets,pets,True
+губки и средство для посуды 350,household,household,True
+робот-пылесос 15000,household,household,True
+стиральный порошок 800,household,household,True
+стрижка 1500,beauty,beauty,True
+маникюр жене 2000,beauty,beauty,True
+шампунь и крем в магнит косметик 900,beauty,beauty,True
+подарок маме на день рождения 3000,gifts,gifts,True
+цветы жене 2500,gifts,gifts,True
+зарплата 150000,income,income,True
+кэшбэк за январь 1200,income,income,True
+возврат за бракованный товар 2500,income,other,False
+перевод маме 10000,transfers,transfers,True
+скинул другу за обед 500,transfers,transfers,True
+500 за непонятно что,other,other,True
+госпошлина 2000,other,other,True
+штраф ГИБДД 500,other,other,True
